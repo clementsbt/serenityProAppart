@@ -1,5 +1,5 @@
-import { redirect } from 'next/navigation';
+import { pageMetadata } from "@/lib/seo";
 
-export default function Home() {
-  redirect('/conciergerie-valfrejus');
-}
+export { default } from "./conciergerie-valfrejus/page";
+
+export const metadata = pageMetadata("home");

@@ -43,39 +43,6 @@ export const metadata: Metadata = {
     address: true,
     telephone: true,
   },
-  alternates: {
-    canonical: "https://serenityproappart.com",
-    languages: {
-      fr: "https://serenityproappart.com",
-      en: "https://serenityproappart.com",
-      de: "https://serenityproappart.com",
-      es: "https://serenityproappart.com",
-      it: "https://serenityproappart.com",
-      nl: "https://serenityproappart.com",
-    },
-  },
-  openGraph: {
-    type: "website",
-    locale: "fr_FR",
-    url: "https://serenityproappart.com",
-    siteName: "Serenity Pro Appart",
-    title: "Serenity Pro Appart | Conciergerie & Gestion Locative Valfréjus",
-    description: "Conciergerie et gestion locative à Valfréjus. Gestion Airbnb, location saisonnière, intendance résidence secondaire,最大化 revenus locatifs.",
-    images: [
-      {
-        url: "/og-image.webp",
-        width: 1200,
-        height: 630,
-        alt: "Serenity Pro Appart - Conciergerie à Valfréjus",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Serenity Pro Appart | Conciergerie & Gestion Locative Valfréjus",
-    description: "Conciergerie et gestion locative à Valfréjus. Gestion Airbnb, intendance résidence secondaire,最大化 revenus locatifs.",
-    images: ["/og-image.webp"],
-  },
   robots: {
     index: true,
     follow: true,
@@ -86,9 +53,6 @@ export const metadata: Metadata = {
       "max-image-preview": "large",
       "max-snippet": -1,
     },
-  },
-  verification: {
-    google: "google-site-verification-code",
   },
 };
 

@@ -45,6 +45,17 @@ export const localBusinessSchema = {
     { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "21:00" }
   ],
   "priceRange": "€€",
+  "areaServed": { "@type": "Place", "name": "Valfréjus" },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services de conciergerie",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Gestion des clés", "url": "https://serenityproappart.com/cles" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ménage", "url": "https://serenityproappart.com/menage" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Location de draps et serviettes", "url": "https://serenityproappart.com/location" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Travaux et réparations", "url": "https://serenityproappart.com/travaux" } }
+    ]
+  },
   "image": "https://serenityproappart.com/logo.webp",
   "sameAs": [
     "https://instagram.com/serenityproappart"
